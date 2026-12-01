@@ -62,11 +62,17 @@
   .plan .price { font-size: 2rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin: var(--s2) 0; }
   .plan .price small { font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--text-2); }
   .plan p { color: var(--text-2); }
-  footer a { display: inline-block; padding: 12px 0; }
-  footer nav { display: flex; flex-wrap: wrap; column-gap: var(--s5); }
-  footer p { max-width: none; }
-  .f-brand strong { color: var(--text); margin-right: var(--s2); }
-  footer { border-top: 1px solid var(--rule); padding: var(--s5) 0 var(--s6); color: var(--text-2); font-size: 0.9375rem; display: grid; gap: var(--s2); }
+  footer { border-top: 1px solid var(--rule); padding: var(--s6) 0 var(--s5); color: var(--text-2); font-size: 0.9375rem; }
+  footer p { max-width: none; margin: 0; }
+  footer ul { list-style: none; margin: 0; padding: 0; }
+  footer a { color: var(--text-2); text-decoration: none; display: inline-block; padding: 6px 0; }
+  footer a:hover { color: var(--text); text-decoration: underline; }
+  .f-top { display: grid; gap: var(--s5); grid-template-columns: 1fr; }
+  .f-name { color: var(--text); font-weight: 700; font-size: 1rem; }
+  .f-h { color: var(--text-3); font-size: 0.75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: var(--s1); }
+  .f-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s2); margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--rule); color: var(--text-3); font-size: 0.8125rem; }
+  .f-base a { color: var(--text-3); padding: 0; }
+  @media (min-width: 760px) { .f-top { grid-template-columns: 2fr 1fr 1fr; } }
 
   @media (min-width: 760px) {
     :root { --gutter: 32px; }
@@ -124,16 +130,30 @@
   </main>
 
   <footer>
-    <p class="f-brand"><strong>Twopitch</strong> A shared assistant for two.</p>
-    <nav aria-label="Footer">
-      <a href="#paper">The paper</a>
-      <a href="#h-home">Stays home</a>
-      <a href="#h-open">Open tools</a>
-      <a href="#h-price">Pricing</a>
-      <a href="https://dyhedral.com">Dyhedral</a>
-    </nav>
-    <p>The waitlist opens soon. Write to <a href="mailto:hello@twopitch.com">hello@twopitch.com</a>.</p>
-    <p>&copy; 2026 Dyhedral LLC. All rights reserved.</p>
+    <div class="f-top">
+      <div>
+        <p class="f-name">Twopitch</p>
+        <p>In development at Dyhedral.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p class="f-h">On this page</p>
+        <ul>
+          <li><a href="#paper">The paper</a></li>
+          <li><a href="#h-home">Stays home</a></li>
+          <li><a href="#h-open">Open tools</a></li>
+          <li><a href="#h-price">Pricing</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="f-h">Contact</p>
+        <a href="mailto:hello@twopitch.com">hello@twopitch.com</a>
+        <p>The waitlist opens soon.</p>
+      </div>
+    </div>
+    <div class="f-base">
+      <p>&copy; 2026 Dyhedral LLC</p>
+      <p><a href="https://dyhedral.com">dyhedral.com</a></p>
+    </div>
   </footer>
 </div>
 </body>
